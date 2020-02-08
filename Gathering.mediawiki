@@ -11,6 +11,6 @@ The '''database''' stores all metadata about publications, pages, OCR data, anno
 The '''central backend''' serves as an interface between the database and other modules. It exposes all its functionality through a web API. This part is also responsible for user authentication and authorization. Included in the central backend is the administration module that lets the system operator modify system’s configuration and manage users.
 
 == See also ==
-* [[Gathering module deployment|Installation & deployment]]
-* [[Gathering module API|API]]
 * [[Gathering module administration manual|Administration panel manual]]
+* [[Gathering module API|API]]
+* [[Gathering module deployment|Installation & deployment]]
