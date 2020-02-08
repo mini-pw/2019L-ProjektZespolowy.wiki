@@ -1,6 +1,9 @@
 = Central backend API =
 This API provides access to the central [[Gathering|gathering module]] that stores all data in the system.
 
+== Pagination ==
+Some API endpoints in this module return a list of results on a series of pages. In such a case, in a response the ''next'' and ''previous'' fields will hold links to adjacent pages.
+
 == Users ==
 === Registration ===
 {|
@@ -45,6 +48,91 @@ This API provides access to the central [[Gathering|gathering module]] that stor
   "token": “XXX”
 }</pre>
 |}
+
+After receiving the token, you should send it with every request as a header:
+ Authorization: Token <token>
+
+== Publications ==
+=== Listing ===
+{|
+! colspan="2" | /api/publications
+|-
+! Request
+! Response
+|-
+| 
+| <pre>{
+"count": 1,
+"next": null,
+"previous": null,
+"results": [
+{
+"id": 1,
+"name": "Test file 2",
+"source": "test",
+"created": "2019-04-14T12:06:10.218195Z",
+"local_file":
+"http://localhost:8000/media/file.pdf",
+"remote_file": "https://example.com/file.pdf",
+"publication_date": "2018-01-01",
+"download_status": "done",
+"annotation_status": "0:new"
+},
+]
+}</pre>
+|}
+
+This endpoint supports pagination.
+
+==== Filters ====
+This list can be filtered using the following set of filters:
+
+{|
+! Name of filter
+! Description
+|-
+| name
+| Documents that contain ''name'' in their name
+|-
+| created_before
+| Documents that were created before ''created_before''. The date is in the YYYY-MM-DD format.
+|-
+| created_after
+| Documents that were created after ''created_after'' (inclusive). The date is in the YYYY-MM-DD format.
+|-
+| publication_date_before
+| Ditto, filters by publication date
+|-
+| publication_date_after
+| Ditto, filters by publication date
+|-
+| source
+| Documents from a specified source. Exact matches only.
+|-
+| download_status
+| Current download status, see section ''Statuses'' for a list of possible values.
+|-
+| annotation_status
+| Current annotation status, see section ''Statuses'' for a list of possible values.
+|-
+| annotated_by_me
+| Can have a value of ''true'' or ''false''. Only documents that were / were not modified by the current user.
+|-
+| min_annotators
+| Documents in which each page was annotated by at least ''min_annotators'' users.
+|-
+| max_annotators
+| Documents in which each page was annotated by at most ''max_annotators'' users.
+|-
+| 
+| 
+|-
+| 
+| 
+|}
+
+
+
 
 
 {|
