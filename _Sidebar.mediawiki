@@ -2,6 +2,8 @@
 * [[Architecture|System architecture]]
 * '''[[Gathering|Gathering module]]'''
 ** [[Gathering module deployment|Installation & deployment]]
+** [[Gathering module API|API]]
+** [[Gathering module administration manual|Administration panel manual]]
 * '''[[Annotations backend]]'''
 ** [[Annotations backend deployment|Installation & deployment]]
 * '''[[Annotations frontend]]'''
