@@ -216,8 +216,14 @@ The most important filter here is ''publication_id'' – that's why it's include
 ! Name of filter
 ! Description
 |-
+| id
+| Page with a specific ID
+|-
 | publication_id
 | Pages of a specific publication
+|-
+| number
+| Pages with a specific number. The page number is 1-based.
 |-
 | annotation_status
 | Pages with a specific annotation status. For a list of possible statuses, see section ''[[Gathering module API#Statuses|Statuses]]''.
