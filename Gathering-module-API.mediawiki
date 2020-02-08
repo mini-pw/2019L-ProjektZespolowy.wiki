@@ -55,30 +55,31 @@ After receiving the token, you should send it with every request as a header:
 == Publications ==
 === Listing ===
 {|
-! colspan="2" | /api/publications
+! colspan="2" | GET /api/publications
 |-
 ! Request
 ! Response
 |-
 | 
 | <pre>{
-"count": 1,
-"next": null,
-"previous": null,
-"results": [
-{
-"id": 1,
-"name": "Test file 2",
-"source": "test",
-"created": "2019-04-14T12:06:10.218195Z",
-"local_file":
-"http://localhost:8000/media/file.pdf",
-"remote_file": "https://example.com/file.pdf",
-"publication_date": "2018-01-01",
-"download_status": "done",
-"annotation_status": "0:new"
-},
-]
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+  {
+    "id": 1,
+    "name": "Test file 2",
+    "source": "test",
+    "created": "2019-04-14T12:06:10.218195Z",
+    "local_file":
+    "http://localhost:8000/media/file.pdf",
+    "remote_file": "https://example.com/file.pdf",
+    "publication_date": "2018-01-01",
+    "download_status": "done",
+    "annotation_status": "0:new"
+  },
+  (...)
+  ]
 }</pre>
 |}
 
@@ -124,15 +125,48 @@ This list can be filtered using the following set of filters:
 | max_annotators
 | Documents in which each page was annotated by at most ''max_annotators'' users.
 |-
-| 
-| 
-|-
-| 
-| 
+| tags
+| Documents that have annotations containing all tags specified in the argument like so: ''tag1,tag2'' (comma-separated).
 |}
 
+=== Adding a document ===
+{|
+! colspan="2" | POST /api/publications/add-new
+|-
+! Request
+! Response
+|-
+| <pre>{
+  "name": "test publication",
+  "source": "test",
+  "remote_file": "http://example.com/file.pdf",
+  "publication_date": "2018-05-08"
+}</pre>
+| <pre>{
+  "id": 6,
+  "name": "test publication",
+  "source": "test",
+  "created": "2019-05-08T22:08:36.518761Z",
+  "local_file": null,
+  "remote_file": "http://example.com/file.pdf",
+  "publication_date": "2018-05-08",
+  "download_status": "downloading",
+  "annotation_status": "0:new"
+}</pre>
+|}
 
+After adding the document, a background task to download it will be launched from the location specified as ''remote_file''. Later it will be converted into PNG files and OCR'ed.
 
+=== Document details ===
+{|
+! colspan="2" | 
+|-
+! Request
+! Response
+|-
+| <pre></pre>
+| <pre></pre>
+|}
 
 
 {|
