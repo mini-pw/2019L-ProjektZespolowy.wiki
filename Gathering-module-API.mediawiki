@@ -111,10 +111,10 @@ This list can be filtered using the following set of filters:
 | Documents from a specified source. Exact matches only.
 |-
 | download_status
-| Current download status, see section ''Statuses'' for a list of possible values.
+| Current download status, see section ''[[Gathering module API#Statuses|Statuses]]'' for a list of possible values.
 |-
 | annotation_status
-| Current annotation status, see section ''Statuses'' for a list of possible values.
+| Current annotation status, see section ''[[Gathering module API#Statuses|Statuses]]'' for a list of possible values.
 |-
 | annotated_by_me
 | Can have a value of ''true'' or ''false''. Only documents that were / were not modified by the current user.
@@ -159,15 +159,78 @@ After adding the document, a background task to download it will be launched fro
 
 === Document details ===
 {|
-! colspan="2" | 
+! colspan="2" | GET /api/publications/''id''
 |-
 ! Request
 ! Response
 |-
-| <pre></pre>
-| <pre></pre>
+| 
+| <pre>{
+  "id": 1,
+  "name": "Test file 2",
+  "source": "test",
+  "created": "2019-04-14T12:06:10.218195Z",
+  "local_file": "http://localhost:8000/media/file.pdf",
+  "remote_file": "https://example.com/file.pdf",
+  "publication_date": "2018-01-01",
+  "download_status": "done",
+  "annotation_status": "0:new"
+}</pre>
 |}
 
+=== Pages of a document ===
+{|
+! colspan="2" | GET /api/publications/pages?publication_id=''id''
+|-
+! Request
+! Response
+|-
+|
+| <pre>{ 
+  "count":2,
+  "next":null,
+  "previous":null,
+  "results":[ 
+    { 
+      "id":1,
+      "publication":3,
+      "number":1,
+      "annotation_status":"0:new",
+      "image":"http://localhost:8000/media/sample_page_1.jpg"
+    },
+    { 
+      "id":2,
+      "publication":3,
+      "number":2,
+      "annotation_status":"0:new",
+      "image":"http://localhost:8000/media/sample_page_2.jpg"
+    }
+  ]
+}</pre>
+|}
+
+The most important filter here is ''publication_id'' – that's why it's included in the example. There are more filters available.
+
+==== Filters ====
+{|
+! Name of filter
+! Description
+|-
+| publication_id
+| Pages of a specific publication
+|-
+| annotation_status
+| Pages with a specific annotation status. For a list of possible statuses, see section ''[[Gathering module API#Statuses|Statuses]]''.
+|-
+| tags
+| Pages that have annotations containing all tags specified in the argument like so: ''tag1,tag2'' (comma-separated).
+|}
+
+== Annotations ==
+
+== Configuration ==
+
+== Statuses ==
 
 {|
 ! colspan="2" | 
