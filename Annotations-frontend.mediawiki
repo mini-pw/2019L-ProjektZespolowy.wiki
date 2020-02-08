@@ -3,6 +3,9 @@ Frontend for the annotations module. Its code can be found in the [https://githu
 
 The purpose of this module is to gather handmade annotations from users. It allows users to add new annotations to unannotated documents, manage, read and edit them. There is also the option to filter annotations by: data of publication, status (new, auto-annotated, annotated) and other parameters. Data gathered using this module is then used in the [[Extract|extraction model]] for training purposes.
 
+== Current deployment ==
+The annotations module is currently deployed on the MiNI cluster. It's available under '''http://annotations.mini.pw.edu.pl/'''
+
 == See also ==
 * '''[[Annotations user manual|User manual]]'''
 * [[Annotations backend deployment|Installation & deployment]]
