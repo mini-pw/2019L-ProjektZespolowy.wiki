@@ -10,3 +10,5 @@ The ChaTa platform is envisioned to be a tool to aid research in the fields of a
 ** [[Gathering]]
 ** [[Annotations backend]]
 ** [[Annotations frontend]]
+** [[Extract]]
+** [[Compare]]
