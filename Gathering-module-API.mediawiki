@@ -1,0 +1,58 @@
+= Central backend API =
+This API provides access to the central [[Gathering|gathering module]] that stores all data in the system.
+
+== Users ==
+=== Registration ===
+{|
+! colspan="2" | POST /api/users/register
+|-
+! Request
+! Response
+|-
+| <pre>{
+  "username": "test_user",
+  "password": "test_password",
+  "first_name": "Jan",
+  "last_name": "Kowalski"
+}</pre>
+| <pre>{
+  "username": "test_user",
+  "email": "",
+  "first_name": "Jan",
+  "last_name": "Kowalski"
+}</pre>
+|}
+
+=== Logging-in ===
+{|
+! colspan="2" | POST /api/users/login
+|-
+! Request
+! Response
+|-
+| <pre>{
+  "username": "test_user",
+  "password": "test_password",
+}</pre>
+| <pre>{
+  "id": 9,
+  "username": "test_user",
+  "email": "",
+  "first_name": "John",
+  "last_name": "Doe",
+  "is_annotator": false,
+  "is_superannotator": false,
+  "token": “XXX”
+}</pre>
+|}
+
+
+{|
+! colspan="2" | 
+|-
+! Request
+! Response
+|-
+| <pre></pre>
+| <pre></pre>
+|}
