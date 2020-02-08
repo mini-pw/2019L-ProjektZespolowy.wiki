@@ -1,11 +1,8 @@
 * '''[https://github.com/mini-pw/2019L-ProjektZespolowy/wiki Home]'''
 * [https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Architecture System architecture]
-----
 * '''[https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Gathering Gathering module]'''
 ** [https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Gathering-module-deployment Installation & deployment]
-----
 * '''[https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Annotations-backend Annotations backend]'''
 ** [https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Annotations-backend-deployment Installation & deployment]
-----
 * '''[https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Annotations-frontend Annotations frontend]'''
 ** [https://github.com/mini-pw/2019L-ProjektZespolowy/wiki/Annotations-frontend-deployment Installation & deployment]
