@@ -232,6 +232,8 @@ The most important filter here is ''publication_id'' – that's why it's include
 | Pages that have annotations containing all tags specified in the argument like so: ''tag1,tag2'' (comma-separated).
 |}
 
+=== OCR ===
+
 == Annotations ==
 === Getting annotations ===
 {|
@@ -448,11 +450,24 @@ The ''data'' field can be any JSON, but '''please''' do keep to the convention s
 
 The ''annotations_used'' field is completely optional and available only to the super annotator. It contains a list of IDs of already existing annotations.
 
-The ''tags'' field is optional and should contain a list of tags (strings of up to 64 characters).
+The ''tags'' field is optional and should contain a list of tags (strings of up to 64 characters). A list of all available tags can be retrieved through the [[Gathering module API#Annotation tags|Annotation tags]] endpoint.
 
 == Configuration ==
+=== Annotation tags ===
+
+=== Object types ===
+
+=== Subobject types ===
+
+== Statistics ==
+=== User statistics ===
+
+=== System statistics ===
 
 == Statuses ==
+=== Download status ===
+
+=== Annotation status ===
 
 {|
 ! colspan="2" | 
