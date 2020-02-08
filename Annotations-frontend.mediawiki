@@ -1,0 +1,8 @@
+= Annotations backend =
+Frontend for the annotations module. Its code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/frontend <code>frontend</code>] directory. It communicates only with the [[annotations backend]].
+
+The purpose of this module is to gather handmade annotations from users. It allows users to add new annotations to unannotated documents, manage, read and edit them. There is also the option to filter annotations by: data of publication, status (new, auto-annotated, annotated) and other parameters. Data gathered using this module is then used in the [[Extract|extraction model]] for training purposes.
+
+== See also ==
+* '''[[Annotations user manual|User manual]]'''
+* [[Annotations backend deployment|Installation & deployment]]
