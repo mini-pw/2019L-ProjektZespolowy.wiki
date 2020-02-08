@@ -233,6 +233,222 @@ The most important filter here is ''publication_id'' – that's why it's include
 |}
 
 == Annotations ==
+=== Getting annotations ===
+{|
+! colspan="2" | GET /api/publications/annotations
+|-
+! Request
+! Response
+|-
+|
+| <pre>{ 
+  "count":2,
+  "next":null,
+  "previous":null,
+  "results":[ 
+    { 
+      "id":15,
+      "user":{ 
+        "id":7,
+        "username":"user",
+        "email":"user@localhost",
+        "first_name":"John",
+        "last_name":"Doe",
+        "is_annotator":true,
+        "is_superannotator":false
+      },
+      "page":1,
+      "data":{ 
+        "foo":"bar"
+      },
+      "created":"2019-05-09T19:22:23.679401Z",
+      "is_used":false,
+      "annotation_status":"2:annotated"
+    },
+    { 
+      "id":16,
+      "user":{ 
+        "id":7,
+        "username":"user",
+        "email":"user@localhost",
+        "first_name":"John",
+        "last_name":"Doe",
+        "is_annotator":true,
+        "is_superannotator":false
+      },
+      "page":1,
+      "data":{ 
+        "some_numbers":[ 
+          1,
+          2,
+          3
+        ]
+      },
+      "created":"2019-05-09T19:22:23.682404Z",
+      "is_used":false,
+      "annotation_status":"2:annotated"
+    }
+  ]
+}</pre>
+|}
+
+'''Only annotations with the highest annotation status will be returned.'''
+
+==== Filters ====
+Annotations can be retrieved for a specific page or document by adding filters:
+{|
+! Name of filter
+! Description
+|-
+| page_id
+| Annotations on a specific page.
+|-
+| page__publication_id
+| Annotations on all pages of a specific document.
+|-
+| tags
+| Annotations containing all tags specified in the argument like so: ''tag1,tag2'' (comma-separated).
+|}
+
+=== Saving annotations ===
+{|
+! colspan="2" | POST /api/publications/annotations
+|-
+! Request
+! Response
+|-
+| <pre>[ 
+  { 
+    "page":1,
+    "annotations_used": [10, 11],
+    "data":{ 
+      "type":[ 
+        "table"
+      ],
+      "x1":0.15,
+      "y1":0.62,
+      "x2":0.28,
+      "y2":0.68,
+      "text":"",
+      "subRegions":[ 
+        { 
+          "type":[ 
+            "title"
+          ],
+          "x1":0.7956469165659008,
+          "y1":0.2911500641299701,
+          "x2":0.8579201934703748,
+          "y2":0.2992731936725096,
+          "text":null,
+          "subRegions":[ 
+            { 
+              "type":null,
+              "x1":0.7956469165659008,
+              "y1":0.2911500641299701,
+              "x2":0.8579201934703748,
+              "y2":0.2992731936725096,
+              "text":"SPHINX",
+              "subRegions":null
+            }
+          ]
+        },
+        { 
+          "type":[ 
+            "x_axis"
+          ],
+          "x1":0.5873434120891003,
+          "y1":0.3079352182862095,
+          "x2":0.8841846209991351,
+          "y2":0.32797638392373524,
+          "text":"",
+          "subRegions":null
+        }
+      ]
+    },
+    "tags":[ 
+      "hard_case",
+      "multiple_items"
+    ]
+  }
+]</pre>
+| <pre>{ 
+  "count":1,
+  "next":null,
+  "previous":null,
+  "results":[ 
+    { 
+      "id":15,
+      "user":{ 
+        "id":7,
+        "username":"user",
+        "email":"user@localhost",
+        "first_name":"John",
+        "last_name":"Doe",
+        "is_annotator":true,
+        "is_superannotator":false
+      },
+      "page":1,
+      "data":{ 
+        "type":[ 
+          "table"
+        ],
+        "x1":0.15,
+        "y1":0.62,
+        "x2":0.28,
+        "y2":0.68,
+        "text":"",
+        "subRegions":[ 
+          { 
+            "type":[ 
+              "title"
+            ],
+            "x1":0.7956469165659008,
+            "y1":0.2911500641299701,
+            "x2":0.8579201934703748,
+            "y2":0.2992731936725096,
+            "text":null,
+            "subRegions":[ 
+              { 
+                "type":null,
+                "x1":0.7956469165659008,
+                "y1":0.2911500641299701,
+                "x2":0.8579201934703748,
+                "y2":0.2992731936725096,
+                "text":"SPHINX",
+                "subRegions":null
+              }
+            ]
+          },
+          { 
+            "type":[ 
+              "x_axis"
+            ],
+            "x1":0.5873434120891003,
+            "y1":0.3079352182862095,
+            "x2":0.8841846209991351,
+            "y2":0.32797638392373524,
+            "text":"",
+            "subRegions":null
+          }
+        ]
+      },
+      "tags":[ 
+        "hard_case",
+        "multiple_items"
+      ],
+      "created":"2019-05-09T19:22:23.679401Z",
+      "is_used":false,
+      "annotation_status":"2:annotated"
+    }
+  ]
+}</pre>
+|}
+
+The ''data'' field can be any JSON, but '''please''' do keep to the convention shown above.
+
+The ''annotations_used'' field is completely optional and available only to the super annotator. It contains a list of IDs of already existing annotations.
+
+The ''tags'' field is optional and should contain a list of tags (strings of up to 64 characters).
 
 == Configuration ==
 
