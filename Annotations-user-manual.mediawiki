@@ -9,7 +9,7 @@ Filters:
 * Annotated by me - documents with at least one page annotated by user.
 * Annotators count - documents with each page annotated through at least X and max Y users.
 * Publication date from, to - documents published between the dates
-* Status - at least one document`s page has this staus.
+* Status - at least one document`s page has this status.
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/search_options.png|Search options]]
 
