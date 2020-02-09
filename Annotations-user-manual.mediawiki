@@ -1,0 +1,107 @@
+= Publications search =
+
+First log in. Then all the publications are visible. To search use the search icon (next to the log in).
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/main_search.png|Search]]
+
+Filters:
+* Name - search for all the documents containing the phrase.
+* Annotated by me - documents with at least one page annotated by user.
+* Annotators count - documents with each page annotated through at least X and max Y users.
+* Publication date from, to - documents published between the dates
+* Status - at least one document`s page has this staus.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/search_options.png|Search options]]
+
+= Annotations =
+== Add annotation ==
+Choose the publication/document that should be annotated (right click on the view of the first page). Then you see the document. You can move between the pages using the pagination bar (bottom of the site).
+Right click on the document shows the context menu with the option "Add annotation".
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/add_annotation.png|Add annotation]]
+
+After clicking on the option the square box is created and the pop up shows.  
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/new_annotation.png|New annotation]]
+
+Type - choose the annotation type.
+Tags - user can add the tags. For example "To discuss" - to mark the hard cases, that need to be discussed.
+
+Clikc "Save" to save or "Cancel" to discard. 
+After save the information is saved (but not in the data base yet). Then the user can click on the square box, change it size and position on the page.
+
+== Edit, delete, copy annotation ==
+Right click on the annotation shows the context menu. Now possible options are: "Add annotation", "Copy annotation", "Edit annotation", "Delete annotation", "Add subobject".
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/annotation_context_menu.png|Context menu]]
+
+Edit annotation - the window shows where types and tags can be changed. 
+Delete annotation - deletes the selected annotation.
+Copy annotation - creates new annotation, copies all metadata and subfields.
+
+== Add subobjects ==
+To add a new subobject, right click on an already annotated object (e.g. a chart, table…) and choose the appropriate type from the submenu.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/subobjects_menu.png|Subobjects menu]]
+
+=== Bounding boxes  ===
+
+Behave the same as the main annotation type.
+
+=== Text annotations  ===
+
+Choose the text annotation from the menu. Afterwards, you can proceed to mark the words by left clicking on them. To mark more words you can also drag the mouse above text while still holding the left mouse button. Text will be marked line-by-line.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/mark_text.png|Mark text]]
+
+While in text annotation mode, two new icons are visible. The trash icon allows discarding changes made to the text annotation. The other button accepts the text annotation, but does not save the entire annotation to the database yet.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/save_text.png|Save or discard text annotation]]
+
+To delete marked words or lines, hold the Shift key and then drag the mouse above text while holding the left mouse button to remove the boxes.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/delete_words.png|Delete words]]
+
+To mark more lines in different places, hold the Ctrl (Cmd on macOS) key and then drag the mouse over more text while holding the left mouse button.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/mark_lines.png|Mark more lines]]
+
+After clicking the accept button, the text annotation will be added to the object being edited.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/text_annotation.png|Text annotation]]
+
+Right click on a text annotation to delete or edit it. The Edit option will re-enable the text annotation mode and let you unmark parts of text or mark more lines. The Delete option removes the subobject.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/edit_text.png|Edit text annotation]]
+
+== Mark multiple annotations ==
+
+Hold Ctrl (Cmd on macOS) to mark multiple annotations.
+
+== Undo changes ==
+
+Click Ctrl+Z (Cmd+Z on macOS) to undo the changes (max. 5 steps back).
+
+== Save to the database ==
+
+After making any changes in the document in the right-bottom corner shows the button. It allows to save the changes in the database.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/save.png|Save]]
+
+== Hard cases annotation ==
+
+Other plot - type allowing annotation of untypical plots, that cannot be matched with any other category.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/other_plot.png|Other plot]]
+
+Overlapping legends - see below how to annotate it.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/legends.png|Legends]]
+
+Many small plots - add as one annotation and use tag “Multiple items”.
+
+[[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/multiple.png|Multiple items]]
+
+= Zoom in/out =
+
+Click alt (cmd on macOS) and then zoom like usually.
