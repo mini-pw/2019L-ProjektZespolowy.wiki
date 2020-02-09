@@ -485,10 +485,117 @@ The ''tags'' field is optional and should contain a list of tags (strings of up 
 
 == Configuration ==
 === Annotation tags ===
+{|
+! colspan="2" | GET /api/publications/annotation-tags
+|-
+! Request
+! Response
+|-
+|
+| <pre>{
+  "count": 2,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "name": "To discuss",
+      "key": "to_discuss",
+      "sortkey": 1
+    },
+    {
+      "name": "Multiple items",
+      "key": "multiple_items",
+      "sortkey": 2
+    }
+  ]
+}</pre>
+|}
 
 === Object types ===
+This endpoint returns available annotation object types, together with subobject types that can be applied to each object type.
+
+{|
+! colspan="2" | GET /api/publications/object-types
+|-
+! Request
+! Response
+|-
+|
+| <pre>{
+    "count": 3,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "name": "Dot plot",
+            "key": "dot_plot",
+            "parent_type": "plot",
+            "subtypes": [],
+            "sortkey": 3
+        },
+        {
+            "name": "Plot",
+            "key": "plot",
+            "parent_type": null,
+            "subtypes": [
+                {
+                    "name": "X axis",
+                    "key": "x_axis",
+                    "is_text_annotation": false,
+                    "orientation": "horizontal",
+                    "sortkey": 8
+                },
+                {
+                    "name": "Text annotation",
+                    "key": "text_annotation",
+                    "is_text_annotation": true,
+                    "orientation": "neutral",
+                    "sortkey": 12
+                }
+            ],
+            "sortkey": 13
+        }
+    ]
+}</pre>
+|}
 
 === Subobject types ===
+{|
+! colspan="2" | GET /api/publications/subobject-types
+|-
+! Request
+! Response
+|-
+|
+| <pre>{
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "name": "Title",
+      "key": "title",
+      "is_text_annotation": true,
+      "orientation": "neutral",
+      "sortkey": 2
+    },
+    {
+      "name": "X axis",
+      "key": "x_axis",
+      "is_text_annotation": false,
+      "orientation": "horizontal",
+      "sortkey": 8
+    },
+    {
+      "name": "Y axis",
+      "key": "y_axis",
+      "is_text_annotation": false,
+      "orientation": "vertical",
+      "sortkey": 10
+    }
+  ]
+}</pre>
+|}
 
 == Statistics ==
 === User statistics ===
@@ -575,14 +682,4 @@ The ''tags'' field is optional and should contain a list of tags (strings of up 
 |-
 | super_annotated
 | '''Document:''' at least one page was annotated by a superannotator<br>'''Page:''' page was annotated by a superannotator<br>'''Annotation:''' annotation was added by a superannotator
-|}
-
-{|
-! colspan="2" | 
-|-
-! Request
-! Response
-|-
-| <pre></pre>
-| <pre></pre>
 |}
