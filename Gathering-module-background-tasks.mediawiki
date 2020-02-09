@@ -27,6 +27,8 @@ This task has an optional argument <code>ocr</code> (True by default), which, wh
 In case the conversion process fails for some reason, the publication's download status is changed to <code>conversion_failed</code> and all further tasks are abandoned.
 
 === perform_ocr ===
+This task is enqueued only by the <code>convert_file</code> task. It performs OCR on the publication and saves obtained data to the database.
 
+'''For more details on the OCR process [[OCR|see the page about OCR]].'''
 
-
+After performing OCR, the publication's download status is changed to <code>done</code> and the publication is now ready for being annotated.
