@@ -492,8 +492,47 @@ The ''tags'' field is optional and should contain a list of tags (strings of up 
 
 == Statistics ==
 === User statistics ===
+{|
+! colspan="2" | GET /api/users/''id''
+|-
+! Request
+! Response
+|-
+|
+| <pre>{ 
+  "id":7,
+  "username":"user",
+  "email":"user@localhost",
+  "first_name":"John",
+  "last_name":"Doe",
+  "is_annotator":true,
+  "is_superannotator":false,
+  "annotations_count":6,
+  "used_annotations_count":0
+}</pre>
+|}
 
 === System statistics ===
+{|
+! colspan="2" | GET /api/publications/statistics
+|-
+! Request
+! Response
+|-
+|
+| <pre>{ 
+  "publications_count":550,
+  "publications_sources":[ 
+    { 
+      "source":"arxiv",
+      "source__count":550
+    }
+  ],
+  "pages_count":9292,
+  "annotated_pages_count":0,
+  "annotations_count":0
+}</pre>
+|}
 
 == Statuses ==
 === Download status ===
