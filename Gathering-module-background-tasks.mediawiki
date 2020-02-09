@@ -1,7 +1,11 @@
 = Background tasks =
 The [[Gathering|gathering module]] performs several tasks related to document handling asynchronously in the background. This page describes all tasks performed by the system and how to configure them.
 
-== Task list ==
+== Task queue ==
+
+=== Configuration ===
+
+== Tasks in the system ==
 Currently all task-related code can be found in a single file: [https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/gathering/backend/app/publications/tasks.py <code>gathering/backend/app/publications/tasks.py</code>].
 
 === save_file_locally ===
@@ -9,11 +13,20 @@ This task is enqueued after a document is added to the database. This task is re
 
 If the download succeeds, the publication's download status is changed to <code>download_converting</code> (see [[Gathering module API#Statuses]] for a full list of all statuses) and the <code>convert_file</code> task is enqueued for this publication.
 
+This task has an optional argument <code>convert</code> (True by default), which, when set to False will cause the task '''not''' to enqueue the <code>convert_file</code> task upon successful completion.
+
 In case the download fails for some reason, the publication's download status is changed to <code>download_failed</code> and all further tasks are abandoned.
 
 === convert_file ===
+This task is enqueued only by the <code>save_file_locally</code> task. It converts the downloaded PDF file into a series of PNG files, one file per page. It uses a resolution of 400 DPI for raster files.
+
+If the conversion succeeds, the publication's download status is changed to <code>download_performing_ocr</code> and the <code>perform_ocr</code> task is enqueued for this publication.
+
+This task has an optional argument <code>ocr</code> (True by default), which, when set to False will cause the task '''not''' to enqueue the <code>perform_ocr</code> task upon successful completion.
+
+In case the conversion process fails for some reason, the publication's download status is changed to <code>conversion_failed</code> and all further tasks are abandoned.
 
 === perform_ocr ===
 
-== Configuration ==
+
 
