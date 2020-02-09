@@ -88,6 +88,10 @@ After making any changes in the document in the right-bottom corner shows the bu
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/save.png|Save]]
 
+= Zoom in/out =
+
+Click alt (cmd on macOS) and then zoom like usually.
+
 == Hard cases annotation ==
 
 Other plot - type allowing annotation of untypical plots, that cannot be matched with any other category.
@@ -101,7 +105,3 @@ Overlapping legends - see below how to annotate it.
 Many small plots - add as one annotation and use tag “Multiple items”.
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/multiple.png|Multiple items]]
-
-= Zoom in/out =
-
-Click alt (cmd on macOS) and then zoom like usually.
