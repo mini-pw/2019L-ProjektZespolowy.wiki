@@ -2,8 +2,10 @@
 The [[Gathering|gathering module]] performs several tasks related to document handling asynchronously in the background. This page describes all tasks performed by the system and how to configure them.
 
 == Task queue ==
+The task queue is managed by Celery and stored on a RabbitMQ message broker. The code is in the same code tree as the rest of the central backend (see the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/gathering/backend/app <code>gathering/backend/app</code>] directory). The Celery worker is ran on a separate Docker container.
 
 === Configuration ===
+The main entrypoint script for the Celery worker is located in [https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/gathering/backend/app/entrypoint_celery.sh <code>gathering/backend/app/entrypoint_celery.sh</code>]. There you can manipulate Celery's settings, such as the number of worker threads. See [https://docs.celeryproject.org/en/stable/userguide/workers.html Celery documentation] for more details.
 
 == Tasks in the system ==
 Currently all task-related code can be found in a single file: [https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/gathering/backend/app/publications/tasks.py <code>gathering/backend/app/publications/tasks.py</code>].
