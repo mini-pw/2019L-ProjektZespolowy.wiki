@@ -4,6 +4,8 @@
 * '''[[Gathering|Gathering module]]'''
 ** [[Gathering module administration manual|Administration panel manual]]
 ** [[Gathering module API|API]]
+** [[Gathering module background tasks|Background tasks]]
+** [[OCR]]
 ** [[Gathering module deployment|Installation & deployment]]
 * '''[[Annotations frontend]]'''
 ** [[Annotations user manual|User manual]]
