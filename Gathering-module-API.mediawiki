@@ -536,8 +536,46 @@ The ''tags'' field is optional and should contain a list of tags (strings of up 
 
 == Statuses ==
 === Download status ===
+{|
+! Status
+! Description
+|-
+| downloading
+| The document is being downloaded.
+|-
+| download_failed
+| There was an error while downloading the document.
+|-
+| converting
+| The document is being converted to PNG.
+|-
+| conversion_failed
+| There was an error while converting the document.
+|-
+| performing_ocr
+| The document is being processed to extract text from it.
+|-
+| done
+| The document is ready for annotating.
+|}
 
 === Annotation status ===
+{|
+! Status
+! Description
+|-
+| 0:new
+| '''Document:''' no pages are annotated<br>'''Page:''' contains no annotations
+|-
+| 1:auto_annotated
+| '''Document:''' at least one page was automatically annotated<br>'''Page:''' contains an automatic annotation<br>'''Annotation:''' annotation was added automatically
+|-
+| 2:annotated
+| '''Document:''' at least one page was annotated by an annotator<br>'''Page:''' page was annotated by an annotator<br>'''Annotation:''' annotation was added by an annotator
+|-
+| super_annotated
+| '''Document:''' at least one page was annotated by a superannotator<br>'''Page:''' page was annotated by a superannotator<br>'''Annotation:''' annotation was added by a superannotator
+|}
 
 {|
 ! colspan="2" | 
