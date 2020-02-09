@@ -1,0 +1,19 @@
+= Background tasks =
+The [[Gathering|gathering module]] performs several tasks related to document handling asynchronously in the background. This page describes all tasks performed by the system and how to configure them.
+
+== Task list ==
+Currently all task-related code can be found in a single file: [https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/gathering/backend/app/publications/tasks.py <code>gathering/backend/app/publications/tasks.py</code>].
+
+=== save_file_locally ===
+This task is enqueued after a document is added to the database. This task is responsible for downloading the file specified in the <code>remote_file</code> field from a remote server and saving it to the local file store.
+
+If the download succeeds, the publication's download status is changed to <code>download_converting</code> (see [[Gathering module API#Statuses]] for a full list of all statuses) and the <code>convert_file</code> task is enqueued for this publication.
+
+In case the download fails for some reason, the publication's download status is changed to <code>download_failed</code> and all further tasks are abandoned.
+
+=== convert_file ===
+
+=== perform_ocr ===
+
+== Configuration ==
+
