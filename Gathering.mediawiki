@@ -18,4 +18,6 @@ The gathering module is currently deployed on the MiNI cluster. Its services are
 == See also ==
 * [[Gathering module administration manual|Administration panel manual]]
 * [[Gathering module API|API]]
+* [[Gathering module background tasks|Background tasks]]
+* [[OCR]]
 * [[Gathering module deployment|Installation & deployment]]
