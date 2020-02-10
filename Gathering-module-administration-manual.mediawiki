@@ -1,8 +1,7 @@
-All of the following functionality is available through the Django administration panel at https://pz-gathering.mini.pw.edu.pl/admin/. Links to all configuration panels are listed there on the main page.
+All of the following functionality is available through the Django administration panel at <br /> https://pz-gathering.mini.pw.edu.pl/admin/. Links to all configuration panels are listed there on the main page.
 = Publications =
 == Annotation object types ==
-The object type panel is available at 
-https://pz-gathering.mini.pw.edu.pl/admin/publications/objecttype/, where all available object types are listed. You add a new object type by clicking on the ''Add object type'' link in the top-right corner.
+The object type panel is available at <br /> https://pz-gathering.mini.pw.edu.pl/admin/publications/objecttype/, where all available object types are listed. You add a new object type by clicking on the ''Add object type'' link in the top-right corner.
 
 One can also edit existing types by clicking on any of the types in the type list. Properties of an object type:
 * '''Name''' – the name visible to the annotator.
@@ -16,7 +15,7 @@ The object types are visible on the annotations frontend in the new/edit annotat
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/annotation_types.png|Annotation types]]
 
 == Annotation subobject types ==
-The available subobject types can be changed at https://pz-gathering.mini.pw.edu.pl/admin/publications/subobjecttype/. 
+The available subobject types can be changed at <br /> https://pz-gathering.mini.pw.edu.pl/admin/publications/subobjecttype/. 
 
 This administration panel is very similar to the one previously described. One can also add, edit and remove subobject types. Properties of a subobject type:
 * '''Name''' – the name visible to the annotator.
@@ -30,7 +29,7 @@ Subobject types are the fields visible on the ''Add subobjects'' menu of each ma
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/subobjects_menu.png|Subobjects menu]]
 
 == Annotation tags ==
-The available annotation tags can be changed at https://pz-gathering.mini.pw.edu.pl/admin/publications/annotationtag/. 
+The available annotation tags can be changed at <br /> https://pz-gathering.mini.pw.edu.pl/admin/publications/annotationtag/. 
 
 This administration panel is very similar to both panels previously described. One can also add, edit and remove annotation tags. Properties of an annotation tag:
 * '''Name''' – the name visible to the annotator.
@@ -44,7 +43,7 @@ Tags are visible on the annotations frontend in the new/edit annotation popup.
 = Authentication and authorization =
 == Change user`s password ==
 
-The password can be changed at https://pz-gathering.mini.pw.edu.pl/admin/auth/user/.
+The password can be changed at <br /> https://pz-gathering.mini.pw.edu.pl/admin/auth/user/.
 
 You will be presented with a list of users. Click on any of them in order to change their password. The ''Change user'' form will be shown. In the ''Info'' section you can find the ''Password'' field with a link to a form that will let you change this user’s password.
 
