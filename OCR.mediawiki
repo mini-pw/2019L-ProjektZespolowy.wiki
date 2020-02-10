@@ -1,0 +1,21 @@
+= OCR =
+To enable annotators to annotate text in publications (see [[Annotations user manual|relevant user manual]]), all publications are processed using an OCR tool. The server storing all documents performs OCR on ingested documents asynchronously in the background and then stores the text data in the database to be used during the annotation process.
+
+== OCR process ==
+The OCR process takes from a few to about 10 seconds per page to perform on a modern multi-core CPU, which makes it too slow to be performed on-demand when the user is about to start annotating the document. To alleviate that, OCR is performed asynchronously on the server when there are resources available. The OCR task is performed by the central backend module.
+Documents to be processed are retrieved automatically from the database based on their current status (downloaded, converted to PNG, not yet processed). The OCR data is saved to the database and later retrieved by other APIs.
+
+'''Read more about the <code>perform_ocr</code> task on [[Gathering module background tasks|this wiki page]].'''
+
+== OCR data storage ==
+The OCR data is stored in the ''Page'' database table, in the ''OCR'' column as binary-encoded JSONs. The same JSONs are exposed through an API to other modules (see the [[Gathering module API#OCR|page on API]] for more information).
+
+== OCR tool ==
+We use Google’s Tesseract as the optical character recognition engine with the tesserocr python wrapper, which is also compatible with the latest Tesseract 4. The new version of Tesseract brings significant improvements to the quality of the recognition process through the use of LSTM neural networks. The output of this tool in our case is a list of words in reading order, with each of them having an associated bounding box. The OCR process is performed on the <code>celery</code> Docker container.
+
+After initial testing we encountered several bugs in the Tesseract library that significantly impacted the quality of results, such as incorrect segmentation of words. The 4.1 version of Tesseract fixes those and other issues, but it is not available in the Debian Buster (currently stable) repository, that we use for the main backend application. Thus, we had to migrate the Docker container to a newer distribution, Debian Bullseye (currently testing), that has Tesseract 4.1 in its repository. That required significant changes in the structure of the container, but it does not affect other modules.
+
+== Current deployment ==
+Currently the server Gathering module is deployed on is a weak single-core VM, which is why we '''strongly discourage performing any OCR on it'''. The process takes up to a minute per page and processing large amounts of data on this server would be very time-consuming.
+
+We recommend performing OCR on an external machine first and then exporting the OCR data in the form of SQL UPDATE statements to the production server. This method has been tested and is known to work.
