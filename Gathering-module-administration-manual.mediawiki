@@ -8,7 +8,7 @@ One can also edit existing types by clicking on any of the types in the type lis
 * '''Name''' – the name visible to the annotator.
 * '''Key''' – the value used to compare the types (in code) and also the value saved in annotation JSONs. We recommend the key to be written in lowercase with underscores (_) as word separators, for consistency.
 * '''Parent type''' – the parent object type this type will inherit all subobject types from. This lets you specify valid subobject types on only one master object type and then inherit these types on other object types.
-* '''Subtypes''' – the subobject types available to annotors for this object type. See the next section for more information on subobject types.
+* '''Subtypes''' – the subobject types available to annotators for this object type. See the next section for more information on subobject types.
 * '''Sortkey''' – a numerical key to be used when ordering object types in the graphical interface for annotators. There are no specific rules for sortkeys, you can use any value that you see fit.
 
 The object types are visible on the annotations frontend in the new/edit annotation popup. 
@@ -18,7 +18,7 @@ The object types are visible on the annotations frontend in the new/edit annotat
 == Annotation subobject types ==
 The available subobject types can be changed at https://pz-gathering.mini.pw.edu.pl/admin/publications/subobjecttype/. 
 
-This admistration panel is very similar to the one previously described. One can also add, edit and remove subobject types. Properties of a subobject type:
+This administration panel is very similar to the one previously described. One can also add, edit and remove subobject types. Properties of a subobject type:
 * '''Name''' – the name visible to the annotator.
 * '''Key''' – the value used to compare the types (in code) and also the value saved in annotation JSONs. We recommend the key to be written in lowercase with underscores (_) as word separators, for consistency.
 * '''Is text annotation''' – sets whether the annotation should be of textual (marking text word by word) or “normal” type (marking objects with a bounding box).
