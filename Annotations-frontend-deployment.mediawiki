@@ -1,0 +1,31 @@
+= Annotations frontend deployment =
+
+== Hardware requirements ==
+The application is not very resource-intensive and can be easily ran on a very small Linux machine. In our setup it was deployed together with annotations backend on the same server.
+
+== Software requirements ==
+To be able to run the frontend, the nginx web server must be installed on the server.
+
+To be able to build the project it is recommended to have npm installed, although it is possible to do it using other tools as well (e.g. yarn).
+
+== Installation ==
+To setup the annotations frontend:
+
+# Make sure that both nginx and npm are installed on the system.
+# Git clone the main code repository to your machine: <br><code>$ git clone https://github.com/mini-pw/2019L-ProjektZespolowy</code>
+# Change the working directory to the frontend directory: <br><code>$ cd 2019L-ProjektZespolowy/annotations</code>
+# If this is the first time building this project, you have to install all required dependencies with npm: <br><code>$ npm install</code>
+# Build the project. First go to the <code>/frontend</code> directory. Then use command: <br><code>$ npm run build</code> This will cause npm to build the project in the build directory.
+# Copy the built files to the <code>/usr/share/nginx/html</code> directory on the server: <br><code>$ cp –r build/* /usr/share/nginx/html</code>
+# Restart the web server: <br><code># systemctl restart nginx</code>
+
+== Configuration ==
+The configuration of the nginx server is to be found in the <code>/etc/nginx/nginx.conf</code> directory on the server. There one can find lines:
+
+<pre>location / {
+  try_files $uri /index.html;
+  root   /usr/share/nginx/html;
+  index  index.html index.htm;
+}
+</pre>
+It informs the server that files from the <code>/usr/share/nginx/html</code> directory should be served in the root location.
