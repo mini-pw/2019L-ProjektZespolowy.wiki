@@ -1,4 +1,3 @@
-= Annotations backend =
 Backend for the annotations module. Its code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/annotations_be <code>annotations_be</code>] directory. It communicates with the central API and the [[Annotations frontend|frontend]].
 
 == See also ==
