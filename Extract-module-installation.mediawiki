@@ -1,0 +1,24 @@
+'''These instructions were not tested, we found them lying around in some old docs.''' They may not work at all, but that's all we have.
+
+== Software requirements ==
+* Pytorch 1.0, build nightly
+* torchvision
+* cocoapi
+* yacs
+* matplotlib
+* GCC >= 4.99
+
+== Installation ==
+# Create a conda environment<br><code>conda create --name maskrcnn_benchmark</code><br><code>conda activate maskrcnn_benchmark</code>
+
+# Install python<br><code>conda install ipython</code>
+
+# Install needed libraries<br><code>pip install ninja yacs cython matplotlib tqdm numpy opencv-python</code>
+
+# Install PyTorch, below an example for CUDA 9.0. Instructions for other CUDA versions can be found here: https://pytorch.org/get-started/locally/<br><code>conda install -c pytorch pytorch-nightly torchvision cudatoolkit=9.0</code><br><code>export INSTALL_DIR=$PWD</code>
+
+# Install pycocotools<br><code>cd $INSTALL_DIR</code><br><code>git clone https://github.com/cocodataset/cocoapi.git</code><br><code>cd cocoapi/PythonAPI</code><br><code>python setup.py build_ext install</code>
+
+# Download the code<br><code>cd $INSTALL_DIR</code><br><code>git clone https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/</code><br><code>cd 2019L-ProjektZespolowy/extract/model/maskrcnn-benchmark</code>
+
+# Install the model<br><code>python setup.py build develop</code><br><code>unset INSTALL_DIR</code>
