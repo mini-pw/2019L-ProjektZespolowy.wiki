@@ -1,17 +1,12 @@
-= Annotations backend deployment =
-
 == Hardware requirements ==
-
 The application itself is mostly a thin Java-based REST API and can be installed on a very small machine. Only x86-based setups were tested, but it is likely to run on any popular CPU architecture.
 
 == Software requirements ==
-
 To be able to run the backend, the OpenJDK 8 must be installed on the server as well as the nginx web server.
 
 To be able to build the project package, it is also helpful to have Maven installed (but it is not necessary, there are also other methods to create the jar file).
 
 == Installation ==
-
 To setup the annotations backend:
 
 # Make sure that nginx, OpenJDK 8 and Maven are installed on the system.
@@ -22,7 +17,6 @@ To setup the annotations backend:
 # Restart the services. <br><code># systemctl restart annotations_be</code> <br><code># systemctl restart nginx</code>
 
 == Configuration ==
-
 The configuration of nginx can be found in the <code>/etc/nginx/nginx.conf</code> file on the server. The most important part are these lines of the file:
 
 <pre>location /api/annotations {
