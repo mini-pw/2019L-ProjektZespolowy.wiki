@@ -1,4 +1,3 @@
-= Background tasks =
 The [[Gathering|gathering module]] performs several tasks related to document handling asynchronously in the background. This page describes all tasks performed by the system and how to configure them.
 
 == Task queue ==
