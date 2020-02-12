@@ -1,4 +1,3 @@
-= OCR =
 To enable annotators to annotate text in publications (see [[Annotations user manual|relevant user manual]]), all publications are processed using an OCR tool. The server storing all documents performs OCR on ingested documents asynchronously in the background and then stores the text data in the database to be used during the annotation process.
 
 == OCR process ==
