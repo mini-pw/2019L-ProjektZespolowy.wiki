@@ -7,10 +7,13 @@
 ** [[Gathering module background tasks|Background tasks]]
 ** [[OCR]]
 ** [[Gathering module deployment|Installation & deployment]]
+** [[Gathering module unit tests|Unit tests]]
 * '''[[Annotations frontend]]'''
 ** [[Annotations user manual|User manual]]
 ** [[Annotations frontend deployment|Installation & deployment]]
+** [[Annotations frontend unit tests|Unit tests]]
 * '''[[Annotations backend]]'''
 ** [[Annotations backend deployment|Installation & deployment]]
 * '''[[Extract]]'''
+** [[Extract module installation|Installation]]
 * '''[[Compare]]'''
