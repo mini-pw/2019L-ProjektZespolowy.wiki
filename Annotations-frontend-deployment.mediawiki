@@ -1,5 +1,3 @@
-= Annotations frontend deployment =
-
 == Hardware requirements ==
 The application is not very resource-intensive and can be easily ran on a very small Linux machine. In our setup it was deployed together with annotations backend on the same server.
 
