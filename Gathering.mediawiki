@@ -1,5 +1,3 @@
-= Gathering module =
-== Overview ==
 The main module, enabling communication between all other parts of the system. The gathering module consists of a scraper, document store, database and the central backend. This module's code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/gathering <code>gathering</code>] directory.
 
 The '''scraper''' is responsible for crawling web pages from the World Health Organization and Arxiv containing documents, downloading them and ingesting them into the database. When the gathering module is started by the system operator, it looks for new publications and adds them to the database. These publications are later downloaded asynchronously in the background. The downloaded files are in the PDF format, which makes it necessary to divide them into pages, while converting them to the PNG format.
