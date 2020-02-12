@@ -1,3 +1,4 @@
+== Overview ==
 The ChaTa platform consists of several modules hosted on virtual servers provided by our faculty, as presented on the diagram below.
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/modules.png|Modules diagram]]
