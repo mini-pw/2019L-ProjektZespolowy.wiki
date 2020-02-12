@@ -1,4 +1,3 @@
-= Central backend API =
 This API provides access to the central [[Gathering|gathering module]] that stores all data in the system.
 
 == Pagination ==
