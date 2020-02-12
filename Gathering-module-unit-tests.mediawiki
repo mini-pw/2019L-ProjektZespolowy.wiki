@@ -1,0 +1,6 @@
+Unit tests for the gathering module were written in pytest. Unit tests can be found in files named <code>tests.py</code>. The main configuration file for pytest is [https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/gathering/backend/app/pytest.ini <code>pytest.ini</code>] in the <code>app</code> directory.
+
+== Running tests ==
+In order to run tests, first make sure you have pytest installed and configured properly: https://docs.pytest.org/en/latest/getting-started.html
+
+Then, simply go to the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/gathering/backend/app <code>app</code>] directory and run the pytest command:<br><code>$ pytest</code>
