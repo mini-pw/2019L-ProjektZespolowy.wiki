@@ -7,22 +7,26 @@ The ChaTa platform consists of several modules hosted on virtual servers provide
 === [[Gathering]] ===
 The main module, enabling communication between all other parts of the system. The gathering module consists of a scraper, document store, database and the central backend. This module's code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/gathering <code>gathering</code>] directory.
 
-'''See the [[Gathering|page about this module]] for more information.'''
+See the '''[[Gathering|page about this module]]''' for more information.
 
 === Annotations ===
 The annotations application consists of the '''[[Annotations backend|backend]]''' (in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/annotations_be <code>annotations_be</code>] directory) communicating with the central API and the '''[[Annotations frontend|frontend]]''' (in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/frontend <code>frontend</code>] directory). Its main purpose is to gather handmade annotations from users. It allows users to add new annotations to unannotated documents, manage, read and edit them. There is also the option to filter annotations by: data of publication, status (new, auto-annotated, annotated) and other parameters. Data gathered using this module is then used in the extraction model for training purposes.
 
 Read more: '''[[Annotations frontend]]''' and '''[[Annotations backend]]'''.
 
-=== Extraction model ===
+=== [[Extract|Extraction model]] ===
 The extraction model is trained on annotated documents and performs automatic charts and tables recognition on unannotated documents. This module's code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/extract <code>extract</code>] directory.
 
 The data used to train the model is taken from the database, which contains annotations created by annotators. This module can automatically find annotations in a scanned document and store its results in the database with the auto-annotated status.
 
-=== Compare ===
+See the '''[[Extract|page about this module]]''' for more information.
+
+=== [[Compare]] ===
 The compare application also has a backend communicating with the central API and a frontend. This module's code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/compare <code>compare</code>] directory.
 
 Its goal is to compare annotation quality using human testers. Through this module users are able to add experiments that will allow them to assess the charts based on some criterium. The criterium can be for instance readability, aesthetics, or the amount of information. Later the data can be used to train models, so that they can perform automatic assessment.
+
+See the '''[[Compare|page about this module]]''' for more information.
 
 == Servers ==
 Currently the system is spread over three virtual servers hosted on the MiNI cluster. They communicate with each other over the local network.
