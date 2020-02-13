@@ -1,0 +1,8 @@
+Unit tests can be found in <code>tests</code> directories, the files are always named: <code>FileName.test.js</code>.
+
+== Running tests ==
+
+To run the tests go to the main frontend directory and run command:
+<br><code>$ npm run test</code>
+
+Npm has to be available on your machine.
