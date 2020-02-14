@@ -1,0 +1,6 @@
+The compare application also has a backend communicating with the central API and a frontend. This module's code can be found in the [https://github.com/mini-pw/2019L-ProjektZespolowy/tree/master/compare <code>compare</code>] directory.
+
+Its goal is to compare annotation quality using human testers. Through this module users are able to add experiments that will allow them to assess the charts based on some criterium. The criterium can be for instance readability, aesthetics, or the amount of information. Later the data can be used to train models, so that they can perform automatic assessment.
+
+== Current deployment ==
+The Compare application is currently deployed on the MiNI cluster and available under '''https://chata.mini.pw.edu.pl/'''
