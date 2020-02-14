@@ -1,4 +1,4 @@
-All of the following functionality is available through the Django administration panel at under /admin on the gethering server. Currently the administration panel is deployed under https://pz-gathering.mini.pw.edu.pl/admin/
+All of the following functionality is available through the Django administration panel at under /admin on the gathering server. Currently the administration panel is deployed under '''https://pz-gathering.mini.pw.edu.pl/admin/'''
 
 '''Links to all configuration panels described below are listed on the main page of the administration panel.'''
 
@@ -45,7 +45,6 @@ Tags are visible on the annotations frontend in the new/edit annotation popup.
 
 = Authentication and authorization =
 == Change user`s password ==
-
 The password can be changed at /admin/auth/user/.
 
 You will be presented with a list of users. Click on any of them in order to change their password. The ''Change user'' form will be shown. In the ''Info'' section you can find the ''Password'' field with a link to a form that will let you change this user’s password.
