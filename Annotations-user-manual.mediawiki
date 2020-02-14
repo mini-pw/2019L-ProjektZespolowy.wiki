@@ -90,7 +90,7 @@ After making any changes in the document in the right-bottom corner shows the bu
 
 = Zoom in/out =
 
-Click alt (cmd on macOS) and then zoom like usually.
+Hold Alt (Cmd on macOS) and then scroll your mouse wheel to zoom in or out on page.
 
 = Hard cases annotation =
 
