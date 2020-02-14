@@ -1,6 +1,5 @@
 * '''[[Home]]'''
 * [[Architecture|System architecture]]
-* [[Authors]]
 * '''[[Gathering|Gathering module]]'''
 ** [[Gathering module administration manual|Administration panel manual]]
 ** [[Gathering module API|API]]
