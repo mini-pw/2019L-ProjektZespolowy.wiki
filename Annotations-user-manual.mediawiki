@@ -1,6 +1,6 @@
 = Publications search =
 
-First log in. Then all the publications are visible. To search use the search icon (next to the log in).
+After logging-in, you will be presented with a list of all publications. To filter the publications, use the search icon (next to the log in button).
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/main_search.png|Search]]
 
@@ -8,7 +8,7 @@ Filters:
 * '''Name''' - search for all the documents containing the phrase.
 * '''Annotated by me''' - documents with at least one page annotated by user.
 * '''Annotators count''' - documents with each page annotated through at least X and max Y users.
-* '''Publication date from, to''' - documents published between the dates
+* '''Publication date from, to''' - documents published between the dates.
 * '''Status''' - at least one document`s page has this status.
 
 [[https://github.com/mini-pw/2019L-ProjektZespolowy/blob/master/docs/img/search_options.png|Search options]]
